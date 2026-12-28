@@ -1,0 +1,7 @@
+matlab/results/
+python/.venv/
+python/satellite_orbit_outputs/
+.ipynb_checkpoints/
+__pycache__/
+calculations/verified/
+*.asv

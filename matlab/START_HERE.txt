@@ -1,0 +1,108 @@
+SATELLITE ORBIT TEAM PROJECT | MATLAB R2024b
+===========================================
+Simulation and Comparative Analysis of MCMC and Gaussian-Sum Extended
+Kalman Filtering for Satellite Orbit Determination
+
+1. Extract the ENTIRE ZIP into a writable folder on your computer.
+2. Open MATLAB R2024b. Set Current Folder to the extracted folder containing
+   run_orbit_team.m (not the parent folder or reference_results).
+3. Enter in Command Window:
+       test_team_package
+4. Recommended first run:
+       R = run_orbit_team('demo');
+   This runs the improved MCMC on two archived 1 km cases (A and B), using
+   the full 4-chain sample budget. It compares cached original MCMC and GS-EKF
+   with newly computed improved MCMC. No file dialogs, no internet or Python.
+5. For viewing the team's actual previously completed results without running:
+       R = run_orbit_team('review');
+
+FULL PROJECT FROM SCRATCH (choose ONE)
+------------------------------------
+   R = run_orbit_team('representative');
+       All 16 representative cases, original and improved MCMC + GS-EKF,
+       ABS replay, SNEES and sample-size analysis. No repeated trials.
+       Useful before the long full study.
+   R = run_orbit_team('full',3,3);
+       Smaller complete pipeline: 3 paired repeats per each of 16 scenarios
+       in both the original and improved stages; 3 covariance trials per
+       each of 4 conditions (12 paired covariance replays).
+   R = run_orbit_team('full');
+       Full study: 30 paired repeats per scenario (480 original and 480
+       improved paired trials), plus 5 covariance trials per condition
+       (20 paired replays), plus all 16 representative cases in both stages.
+       Equivalent to run_orbit_team('full',30,5). This is computationally
+       expensive. Do the demo or smaller run first. Do not run all options
+       sequentially unless you want duplicate experiments.
+
+RUN EACH PART SEPARATELY (no previous local computation needed)
+------------------------------------------------------------
+   R1 = run_orbit_team('original',0);   % all 16 original representatives
+   R2 = run_orbit_team('improve',0);    % improved all 16 saved representatives
+   R3 = run_orbit_team('extension',0);  % ABS replay and saved covariance study
+   R3 = run_orbit_team('extension',5);  % ABS + 20 paired covariance reruns
+Change the second argument of original/improve to 3 or 30 to run repeated
+trials. The improve and extension modes use the included archived inputs,
+so they can be run separately in any order. They never overwrite them.
+For the original quick synthetic smoke demonstration:
+   run_satellite_project
+For original A or B alone:
+   run_satellite_project('full','A')
+   run_satellite_project('full','B')
+
+MANUAL CHAINING OF NEWLY COMPUTED DATA
+------------------------------------
+To use newly computed original data instead of the archived results:
+   [T1,baseFolder] = run_satellite_project('full','both',3);
+   [T2,~,improvedFolder] = run_stage65_pilot(baseFolder,'all',3);
+   [extensionFolder,~] = run_final_extension(improvedFolder,3);
+Use all 16 full representative cases for the final extension (not a 2-case
+pilot). All original functions are still available. The old interactive
+run_stage65_pilot and run_final_extension commands still work; select the
+correct saved original and improved data, respectively. The launcher avoids
+those selection dialogs. Do NOT click Run on low-level helper functions.
+
+OUTPUTS AND ARCHIVED EVIDENCE
+-----------------------------
+New outputs: results/<timestamp> or results/stage65_<timestamp> or
+results/final_extension_<timestamp> when launched by run_orbit_team.
+Manual stage calls default to their original nested/adjacent output folders.
+R returns exact output folder paths. New MATLAB figures are PNG and FIG.
+To open a new folder on Windows: winopen(R.improved), etc.
+
+Archived results are NOT outputs of your new runs. Included in:
+  reference_results/01_original: Dec 7 full run, 16 MAT inputs, tables and PNGs.
+  reference_results/02_improved: Dec 11 full run, 16 MAT inputs, 480 repeated
+      improved MCMC and GS-EKF rows each, diagnostics summaries and PNGs.
+  reference_results/03_extension: Dec 11 ABS, SNEES and sample-size CSV/PNGs.
+For a compact shareable package the archived editable FIGs, per-trial Stage65
+MAT diagnostic files and extension covariance MAT files are omitted. All 32
+representative MAT inputs and the complete archived CSVs are retained.
+New runs regenerate the original outputs, including their FIG/MAT files.
+original_documentation/ contains the three original READMEs and independent
+Python checks for reference only; Python is not required for MATLAB runs.
+
+INTERPRETATION
+--------------
+Original vs improved Batch MCMC, sequential GS-EKF, synthetic orbit and
+Swarm-A reference ephemeris with simulated Cartesian position observations.
+No ground-station angles-only tracking or EnGMF/MCMC-EnGMF is implemented.
+Full-arc batch MCMC sees future observations relative to a sequential filter;
+compare final-epoch errors as well as full-arc RMSE. Stage65 convergence
+criteria: basic Rhat <= 1.01, split Rhat <= 1.01, ESS >= 400 for each state.
+Report failed screens; passing is not proof of universal convergence.
+SNEES uses six-state covariance at the endpoint. A reference value of 1 is
+not a guaranteed pass threshold. Sample prefixes (100..4800) are not separate
+MCMC runs. Covariance trials reuse earlier seeds and are not additional
+independent trials. Five trials per condition is exploratory. Archived
+results were obtained on the team's MATLAB setup; hardware/runtime may vary.
+
+VERIFICATION AND CHANGES
+------------------------
+Shared mathematical helper files were identical in all 3 supplied ZIPs.
+They are preserved byte-for-byte. Only three entry point signatures/output
+folder handling were extended, plus this launcher and package test. The
+merged archive was checked for expected files, all 32 MAT structures, 480
+archived improved convergence passes, and 160 valid archived covariance rows.
+MATLAB itself is not installed in the merge environment, so the newly added
+launcher and package test have not been executed in MATLAB R2024b. Run the
+package test and demo first. No extra toolbox is intended to be required.

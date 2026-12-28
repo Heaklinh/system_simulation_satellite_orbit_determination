@@ -1,0 +1,5 @@
+# Research report editing
+- Word is the easiest version for all five members to edit together: `Research_Report_and_Calculation_Guide.docx` (equations are editable Word math).
+- `Research_Report_and_Calculation_Guide.md` is the source text with LaTeX math, ideal for version-control diffs. To regenerate Word with Pandoc: `pandoc Research_Report_and_Calculation_Guide.md -o Research_Report_and_Calculation_Guide.docx` (uses default styles unless you supply a reference document).
+- `Research_Report_and_Calculation_Guide.tex` is a standalone LaTeX document. Keep sibling `evidence/` intact. From the `report/` directory compile with `xelatex Research_Report_and_Calculation_Guide.tex` twice. For Overleaf upload the root folder structure and set the main document; adjust figure relative paths if necessary.
+- This is a team-review report draft grounded in the archived results. Confirm references, instructor-approved scope and individual contributions before submission. Do not replace actual limitations with stronger claims.

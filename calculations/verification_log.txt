@@ -1,0 +1,38 @@
+Original screening: 0 /480
+Improved screening: 480 /480; worst Rhat/split, min ESS: 1.00384308754575 1.00514748354484 1629.57809128619
+Original means (km, km/s):
+                PositionRMSE_km  VelocityRMSE_km_s  FinalPositionError_km
+Method                                                                  
+GS-EKF filter         0.591587           0.002975               0.253754
+MCMC batch            3.818806           0.004013               3.448356
+Improved stage means (km, km/s, s):
+                PositionRMSE_km  ...  Runtime_s
+Method                          ...           
+GS-EKF                0.591587  ...   0.078137
+Improved MCMC         0.210033  ...  13.900243
+
+[2 rows x 4 columns]
+Agent state/sensor events: 38952
+Verified trajectory rows: 32 GS covariance rows: 20
+Saved outputs: ./calculations/verified
+Posterior checked: A_Gaussian_1km 1
+Posterior checked: A_Gaussian_1km 2
+Posterior checked: A_Gaussian_1km 3
+Posterior checked: A_Gaussian_1km 4
+Posterior checked: A_Gaussian_1km 5
+Posterior checked: A_Gaussian_46 1
+Posterior checked: A_Gaussian_46 2
+Posterior checked: A_Gaussian_46 3
+Posterior checked: A_Gaussian_46 4
+Posterior checked: A_Gaussian_46 5
+Posterior checked: B_Gaussian_1km 1
+Posterior checked: B_Gaussian_1km 2
+Posterior checked: B_Gaussian_1km 3
+Posterior checked: B_Gaussian_1km 4
+Posterior checked: B_Gaussian_1km 5
+Posterior checked: B_Gaussian_46 1
+Posterior checked: B_Gaussian_46 2
+Posterior checked: B_Gaussian_46 3
+Posterior checked: B_Gaussian_46 4
+Posterior checked: B_Gaussian_46 5
+All 140 MCMC covariance scores verified.
