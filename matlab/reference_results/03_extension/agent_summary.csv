@@ -1,0 +1,37 @@
+Case,Trial,Mode,Epochs,StateSensorEvents,Scheduled,Available,OutageMissing,SatelliteSent,SensorReceived,MCMCReceived,GSEKFReceived
+A_Gaussian_46,0,Saved replay,541,1082,46,46,0,541,541,541,541
+A_Gaussian_181,0,Saved replay,541,1082,181,181,0,541,541,541,541
+A_Gaussian_1km,0,Saved replay,541,1082,541,541,0,541,541,541,541
+A_Gaussian_0p5km,0,Saved replay,541,1082,541,541,0,541,541,541,541
+A_Gaussian_2km,0,Saved replay,541,1082,541,541,0,541,541,541,541
+A_Gaussian_5km,0,Saved replay,541,1082,541,541,0,541,541,541,541
+A_GaussianMixture_95_5,0,Saved replay,541,1082,541,541,0,541,541,541,541
+A_Tracking_outage,0,Saved replay,541,1082,541,481,60,541,541,541,541
+B_Gaussian_46,0,Saved replay,541,1082,46,46,0,541,541,541,541
+B_Gaussian_181,0,Saved replay,541,1082,181,181,0,541,541,541,541
+B_Gaussian_1km,0,Saved replay,541,1082,541,541,0,541,541,541,541
+B_Gaussian_0p5km,0,Saved replay,541,1082,541,541,0,541,541,541,541
+B_Gaussian_2km,0,Saved replay,541,1082,541,541,0,541,541,541,541
+B_Gaussian_5km,0,Saved replay,541,1082,541,541,0,541,541,541,541
+B_GaussianMixture_95_5,0,Saved replay,541,1082,541,541,0,541,541,541,541
+B_Tracking_outage,0,Saved replay,541,1082,541,481,60,541,541,541,541
+A_Gaussian_46,1,Recomputed through agents,541,1082,46,46,0,541,541,541,541
+A_Gaussian_46,2,Recomputed through agents,541,1082,46,46,0,541,541,541,541
+A_Gaussian_46,3,Recomputed through agents,541,1082,46,46,0,541,541,541,541
+A_Gaussian_46,4,Recomputed through agents,541,1082,46,46,0,541,541,541,541
+A_Gaussian_46,5,Recomputed through agents,541,1082,46,46,0,541,541,541,541
+A_Gaussian_1km,1,Recomputed through agents,541,1082,541,541,0,541,541,541,541
+A_Gaussian_1km,2,Recomputed through agents,541,1082,541,541,0,541,541,541,541
+A_Gaussian_1km,3,Recomputed through agents,541,1082,541,541,0,541,541,541,541
+A_Gaussian_1km,4,Recomputed through agents,541,1082,541,541,0,541,541,541,541
+A_Gaussian_1km,5,Recomputed through agents,541,1082,541,541,0,541,541,541,541
+B_Gaussian_46,1,Recomputed through agents,541,1082,46,46,0,541,541,541,541
+B_Gaussian_46,2,Recomputed through agents,541,1082,46,46,0,541,541,541,541
+B_Gaussian_46,3,Recomputed through agents,541,1082,46,46,0,541,541,541,541
+B_Gaussian_46,4,Recomputed through agents,541,1082,46,46,0,541,541,541,541
+B_Gaussian_46,5,Recomputed through agents,541,1082,46,46,0,541,541,541,541
+B_Gaussian_1km,1,Recomputed through agents,541,1082,541,541,0,541,541,541,541
+B_Gaussian_1km,2,Recomputed through agents,541,1082,541,541,0,541,541,541,541
+B_Gaussian_1km,3,Recomputed through agents,541,1082,541,541,0,541,541,541,541
+B_Gaussian_1km,4,Recomputed through agents,541,1082,541,541,0,541,541,541,541
+B_Gaussian_1km,5,Recomputed through agents,541,1082,541,541,0,541,541,541,541
