@@ -1,0 +1,17 @@
+Experiment,Scenario,GroupCount,mean_MCMCScreenPass
+A,GaussianMixture_95_5,30,0
+A,Gaussian_0p5km,30,0
+A,Gaussian_181,30,0
+A,Gaussian_1km,30,0
+A,Gaussian_2km,30,0
+A,Gaussian_46,30,0
+A,Gaussian_5km,30,0
+A,Tracking_outage,30,0
+B,GaussianMixture_95_5,30,0
+B,Gaussian_0p5km,30,0
+B,Gaussian_181,30,0
+B,Gaussian_1km,30,0
+B,Gaussian_2km,30,0
+B,Gaussian_46,30,0
+B,Gaussian_5km,30,0
+B,Tracking_outage,30,0
