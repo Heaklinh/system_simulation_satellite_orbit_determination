@@ -1,0 +1,17 @@
+Case,Epochs,StateAndSensorEvents,Scheduled,Available,OutageMissing,ReplayMatches,Mode
+A_GaussianMixture_95_5,541,1082,541,541,0,True,cached estimator output replay
+A_Gaussian_0p5km,541,1082,541,541,0,True,cached estimator output replay
+A_Gaussian_181,541,1082,181,181,0,True,cached estimator output replay
+A_Gaussian_1km,541,1082,541,541,0,True,cached estimator output replay
+A_Gaussian_2km,541,1082,541,541,0,True,cached estimator output replay
+A_Gaussian_46,541,1082,46,46,0,True,cached estimator output replay
+A_Gaussian_5km,541,1082,541,541,0,True,cached estimator output replay
+A_Tracking_outage,541,1082,541,481,60,True,cached estimator output replay
+B_GaussianMixture_95_5,541,1082,541,541,0,True,cached estimator output replay
+B_Gaussian_0p5km,541,1082,541,541,0,True,cached estimator output replay
+B_Gaussian_181,541,1082,181,181,0,True,cached estimator output replay
+B_Gaussian_1km,541,1082,541,541,0,True,cached estimator output replay
+B_Gaussian_2km,541,1082,541,541,0,True,cached estimator output replay
+B_Gaussian_46,541,1082,46,46,0,True,cached estimator output replay
+B_Gaussian_5km,541,1082,541,541,0,True,cached estimator output replay
+B_Tracking_outage,541,1082,541,481,60,True,cached estimator output replay
