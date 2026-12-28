@@ -1,0 +1,41 @@
+Case,Trial,Method,PositionRMSE_difference_m,FinalPositionError_difference_m
+A_Gaussian_46,1,Improved MCMC,0.0,0.0
+A_Gaussian_46,1,GS-EKF,-1.1368683772161603e-13,0.0
+A_Gaussian_46,2,Improved MCMC,0.0,0.0
+A_Gaussian_46,2,GS-EKF,0.0,1.1368683772161603e-13
+A_Gaussian_46,3,Improved MCMC,0.0,0.0
+A_Gaussian_46,3,GS-EKF,0.0,0.0
+A_Gaussian_46,4,Improved MCMC,-5.684341886080802e-14,0.0
+A_Gaussian_46,4,GS-EKF,1.1368683772161603e-13,0.0
+A_Gaussian_46,5,Improved MCMC,0.0,-5.684341886080802e-14
+A_Gaussian_46,5,GS-EKF,0.0,0.0
+A_Gaussian_1km,1,Improved MCMC,0.0,0.0
+A_Gaussian_1km,1,GS-EKF,0.0,-1.4210854715202004e-14
+A_Gaussian_1km,2,Improved MCMC,0.0,0.0
+A_Gaussian_1km,2,GS-EKF,0.0,5.684341886080802e-14
+A_Gaussian_1km,3,Improved MCMC,0.0,0.0
+A_Gaussian_1km,3,GS-EKF,0.0,0.0
+A_Gaussian_1km,4,Improved MCMC,-2.842170943040401e-14,0.0
+A_Gaussian_1km,4,GS-EKF,0.0,0.0
+A_Gaussian_1km,5,Improved MCMC,0.0,1.4210854715202004e-14
+A_Gaussian_1km,5,GS-EKF,0.0,0.0
+B_Gaussian_46,1,Improved MCMC,0.0,0.0
+B_Gaussian_46,1,GS-EKF,0.0,0.0
+B_Gaussian_46,2,Improved MCMC,-1.0231815394945443e-12,0.0
+B_Gaussian_46,2,GS-EKF,0.0,0.0
+B_Gaussian_46,3,Improved MCMC,0.0,0.0
+B_Gaussian_46,3,GS-EKF,1.1368683772161603e-13,0.0
+B_Gaussian_46,4,Improved MCMC,0.0,0.0
+B_Gaussian_46,4,GS-EKF,-1.1368683772161603e-13,0.0
+B_Gaussian_46,5,Improved MCMC,0.0,0.0
+B_Gaussian_46,5,GS-EKF,0.0,0.0
+B_Gaussian_1km,1,Improved MCMC,-1.4210854715202004e-14,0.0
+B_Gaussian_1km,1,GS-EKF,5.684341886080802e-14,0.0
+B_Gaussian_1km,2,Improved MCMC,-2.842170943040401e-14,-2.842170943040401e-14
+B_Gaussian_1km,2,GS-EKF,5.684341886080802e-14,0.0
+B_Gaussian_1km,3,Improved MCMC,0.0,0.0
+B_Gaussian_1km,3,GS-EKF,1.0231815394945443e-12,0.0
+B_Gaussian_1km,4,Improved MCMC,0.0,0.0
+B_Gaussian_1km,4,GS-EKF,5.684341886080802e-14,1.4210854715202004e-14
+B_Gaussian_1km,5,Improved MCMC,0.0,0.0
+B_Gaussian_1km,5,GS-EKF,5.684341886080802e-14,1.4210854715202004e-14
